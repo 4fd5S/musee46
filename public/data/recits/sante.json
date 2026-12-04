@@ -1,0 +1,49 @@
+{
+ "salle": "sante",
+ "_note": "Couche de récit (visiteurs). Les faits proviennent uniquement de oeuvres.json et, pour les œuvres reliées, de achievements.json. oeuvres.json et salles.json restent la source de vérité.",
+ "ouverture": "Il fut un temps où attendre un traitement, c’était parfois attendre contre le temps lui-même. Cette salle garde la mémoire de celles et ceux qui ont raccourci cette attente : au laboratoire, à l’hôpital, au chevet d’un seul patient.",
+ "introduction": "Entre 2020 et 2023, trois avancées réelles ont changé la manière de soigner : un vaccin conçu à partir d’un messager génétique, un médicament qui corrige des cellules du sang, un pont électronique qui rend des pas à un homme paralysé. Au-delà de 2026, deux souvenirs imaginés prolongent ces efforts.",
+ "cloture": "Soigner n’a jamais été l’affaire d’un seul geste. Chaque découverte de cette salle a demandé des années de patience, et chacune laisse une question ouverte : comment la faire parvenir à toutes celles et ceux qui en ont besoin ?",
+ "oeuvres": {
+  "arn-messager": {
+   "accroche": "Un message minuscule, écrit pour nos cellules, qui leur apprend à reconnaître un virus.",
+   "contexte": "En 2005, bien avant la pandémie, Katalin Karikó et Drew Weissman travaillent sur l’ARN messager. Ils montrent qu’en modifiant certaines de ses briques, on évite la forte réaction inflammatoire qu’il provoquait.",
+   "probleme": "Fin 2020, la Covid-19 s’est répandue depuis un an et aucun vaccin n’est encore autorisé. Le monde attend.",
+   "decouverte": "Le vaccin confie aux cellules une notice : fabriquer une protéine inoffensive du virus, la protéine Spike. Le système immunitaire apprend ainsi à reconnaître l’intrus. Les premières autorisations arrivent en décembre 2020 : le 2 au Royaume-Uni, le 11 aux États-Unis, puis le 31 la validation d’urgence de l’OMS.",
+   "impact": "Cette validation internationale ouvre la voie aux grandes campagnes de vaccination. En 2023, Katalin Karikó et Drew Weissman reçoivent le prix Nobel de médecine pour un travail commencé près de vingt ans plus tôt.",
+   "cloture": "Moins d’un an entre l’épidémie et le vaccin, mais quinze années de recherche patiente avant cela. Et une inquiétude que l’OMS formulait déjà : que l’accès soit le même pour tous."
+  },
+  "ciseaux-crispr": {
+   "accroche": "Des ciseaux moléculaires, une erreur inscrite dans le sang, et pour la première fois un médicament qui va la chercher à sa source.",
+   "contexte": "En 2020, l’outil d’édition génétique CRISPR vaut le prix Nobel de chimie à ses inventrices. Un an plus tôt, une première patiente atteinte de drépanocytose, Victoria Gray, avait reçu ce traitement dans un essai clinique.",
+   "probleme": "La drépanocytose provoque des crises douloureuses et abîme les organes. Le seul traitement curatif habituel, une greffe de cellules souches, n’est pas possible pour tout le monde.",
+   "decouverte": "En novembre 2023, le Royaume-Uni autorise Casgevy, premier médicament fondé sur CRISPR, contre la drépanocytose et la bêta-thalassémie chez certains patients d’au moins 12 ans. On prélève les cellules souches du patient, on les modifie en laboratoire pour qu’elles produisent beaucoup d’hémoglobine fœtale, puis on les lui rend. Les États-Unis l’approuvent le 8 décembre.",
+   "impact": "Pour les patients éligibles, ce traitement en une seule fois peut réduire ou supprimer les crises. Pour la première fois, l’édition du génome devient un médicament autorisé.",
+   "cloture": "Le traitement reste lourd, et son accès demeure un défi. La réparation existe désormais ; il reste à la rendre possible pour chacun."
+  },
+  "pont-numerique": {
+   "accroche": "Entre une pensée et un pas, il manquait un chemin. Des chercheurs l’ont reconstruit.",
+   "contexte": "Gert-Jan Oskam est paralysé après un accident de vélo. Il accepte de participer à un essai mené par des équipes suisses et françaises, autour de Grégoire Courtine et Jocelyne Bloch.",
+   "probleme": "L’intention de marcher naît toujours dans son cerveau, mais elle n’atteint plus ses jambes.",
+   "decouverte": "Des implants décodent son intention de bouger et la transmettent, sans fil, à sa moelle épinière qu’ils stimulent. Un pont numérique relie de nouveau le cerveau au mouvement.",
+   "impact": "Gert-Jan peut de nouveau se tenir debout, marcher et monter des escaliers. Le résultat est publié en 2023.",
+   "cloture": "À cette date, il ne concernait qu’une seule personne. Une seule, mais assez pour prouver que le chemin pouvait exister."
+  },
+  "pansement-lichen": {
+   "accroche": "Souvenir imaginé. Tout commence par un oubli, sur le rebord d’une fenêtre, un été entier.",
+   "contexte": "Dans ce souvenir que nous racontons depuis 2046, une étudiante laisse derrière elle un gel et un fragment de lichen, posés sur une fenêtre pendant tout l’été.",
+   "probleme": "Loin des grands hôpitaux, il faut savoir vite si une plaie s’infecte.",
+   "decouverte": "À son retour, le gel est resté humide et protégé. Cette surprise lance des années de recherche, puis des essais rigoureux, jusqu’à un pansement qui change de couleur lorsqu’une infection apparaît.",
+   "impact": "Le pansement équipe des dispensaires isolés, là où chaque signal précoce compte.",
+   "cloture": "Ce récit est imaginé. Il rappelle pourtant que la recherche avance aussi par surprises, à condition que quelqu’un prenne le temps de les regarder."
+  },
+  "atlas-antibiotiques": {
+   "accroche": "Souvenir imaginé. Une poignée de terre, prélevée au pied d’un immeuble, a peut-être sauvé quelqu’un.",
+   "contexte": "Dans ce souvenir, des laboratoires de tous les continents décident de mettre leurs analyses en commun. Des élèves s’y joignent en envoyant des échantillons du sol de leur quartier.",
+   "probleme": "Les bactéries résistantes rendent des antibiotiques inefficaces.",
+   "decouverte": "Analyse après analyse, la collecte partagée porte ses fruits. En 2041, deux nouvelles familles d’antibiotiques qui en sont issues sont validées.",
+   "impact": "Elles sont partagées à un prix accessible.",
+   "cloture": "Ce futur n’est pas écrit. Il dit seulement qu’une découverte peut naître de milliers de petites contributions mises bout à bout."
+  }
+ }
+}

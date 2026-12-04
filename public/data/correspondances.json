@@ -1,0 +1,85 @@
+{
+ "_note": "Relations explicites entre les sources. Aucune donnée n'est recopiée ici : seulement des identifiants et des remarques.",
+ "salle_vers_capsule": {
+  "sante": "health",
+  "espace": "space",
+  "climat": "climate",
+  "numerique": "technology",
+  "societe": "society"
+ },
+ "capsules_sans_salle": [
+  "transport",
+  "culture"
+ ],
+ "oeuvre_vers_recherche": {
+  "arn-messager": {
+   "achievement": "HEALTH-003",
+   "conflits": [
+    {
+     "champ": "date d’autorisation",
+     "oeuvres_json": "« dès décembre 2020 »",
+     "achievements_json": "2 déc. (Royaume-Uni), 11 déc. (FDA), 31 déc. (OMS)",
+     "explication": "Pas de contradiction : achievements.json précise les dates. Les dates britannique et américaine y sont marquées « à confirmer auprès des agences »."
+    }
+   ]
+  },
+  "ciseaux-crispr": {
+   "achievement": "HEALTH-002",
+   "conflits": [
+    {
+     "champ": "indications",
+     "oeuvres_json": "drépanocytose et bêta-thalassémie, autorisation britannique",
+     "achievements_json": "drépanocytose, approbation FDA du 8 décembre 2023",
+     "explication": "Pas de contradiction : les deux fichiers décrivent deux autorisations différentes du même médicament."
+    }
+   ]
+  },
+  "telescope-webb": {
+   "achievement": "SPACE-001",
+   "conflits": [
+    {
+     "champ": "annee",
+     "oeuvres_json": 2021,
+     "achievements_json": 2022,
+     "explication": "oeuvres.json date le lancement (25 décembre 2021) ; achievements.json date la publication des premières images (12 juillet 2022). Les deux dates désignent deux événements différents. Le musée garde l’année de oeuvres.json et affiche les deux."
+    }
+   ]
+  },
+  "accord-paris": {
+   "achievement": "CLIMATE-001",
+   "conflits": []
+  },
+  "alphafold": {
+   "achievement": "TECH-002",
+   "conflits": []
+  }
+ },
+ "oeuvres_reelles_sans_source": [
+  "pont-numerique",
+  "ondes-gravitationnelles",
+  "artemis-2",
+  "solar-impulse",
+  "enzyme-plastique",
+  "raspberry-pi",
+  "lets-encrypt",
+  "cartes-haiti",
+  "traite-marrakech",
+  "quartet-tunisien"
+ ],
+ "images_manquantes": [
+  "img/arn-messager.svg",
+  "img/artemis-2.svg",
+  "img/climat.svg",
+  "img/enzyme-plastique.svg",
+  "img/espace.svg",
+  "img/lets-encrypt.svg",
+  "img/numerique.svg",
+  "img/ondes-gravitationnelles.svg",
+  "img/quartet-tunisien.svg",
+  "img/sante.svg",
+  "img/societe.svg",
+  "img/solar-impulse.svg",
+  "img/telescope-webb.svg"
+ ],
+ "remarque_images": "Les fichiers img/*.svg cités par oeuvres.json n'existent dans aucune branche du dépôt. Le musée 3D utilise des modèles procéduraux ; les pages légères affichent l'année à la place."
+}

@@ -1,0 +1,49 @@
+{
+ "salle": "espace",
+ "_note": "Couche de récit (visiteurs). Les faits proviennent uniquement de oeuvres.json et, pour les œuvres reliées, de achievements.json. oeuvres.json et salles.json restent la source de vérité.",
+ "ouverture": "Levez les yeux. Pendant des siècles, le ciel s’est contenté d’être regardé. Dans cette salle, il se met à répondre : par un frisson venu de très loin, par une lumière très ancienne, par quatre voix qui reviennent de la Lune.",
+ "introduction": "De 2015 à 2026, des détecteurs, un télescope et un vaisseau ont élargi ce que nous pouvons percevoir de l’Univers. Au-delà de 2026, deux souvenirs imaginés parlent d’un ciel qu’il faudra aussi entretenir et habiter.",
+ "cloture": "Chaque fois que nous avons mieux entendu le ciel, nous avons aussi mieux compris notre place. Les débris, les coûts et la coopération restent des questions ouvertes : l’espace est un bien commun qui demande du soin.",
+ "oeuvres": {
+  "ondes-gravitationnelles": {
+   "accroche": "Le 14 septembre 2015, pour la première fois, l’humanité a entendu l’espace vibrer.",
+   "contexte": "Un siècle plus tôt, Albert Einstein avait prédit que l’espace-temps pouvait onduler, comme la surface d’un lac.",
+   "probleme": "Pendant cent ans, ces ondes gravitationnelles restent une prédiction : personne ne les a encore captées.",
+   "decouverte": "Ce jour-là, les deux détecteurs LIGO, aux États-Unis, enregistrent le même signal. Il provient de la fusion de deux trous noirs.",
+   "impact": "L’annonce, en février 2016, ouvre une nouvelle façon d’observer l’Univers : non plus seulement le regarder, mais l’écouter.",
+   "cloture": "Il a fallu un siècle entre l’idée et la preuve. Certaines découvertes demandent surtout de la patience, et des instruments capables d’attendre."
+  },
+  "telescope-webb": {
+   "accroche": "Un miroir plié comme une fleur, lancé un jour de Noël, puis déplié loin de la Terre.",
+   "contexte": "Le 25 décembre 2021, le télescope James Webb décolle de Kourou, en Guyane, à bord d’une fusée Ariane 5. Il est né d’un partenariat entre la NASA, l’ESA et l’Agence spatiale canadienne.",
+   "probleme": "La lumière des premières galaxies et des mondes lointains reste invisible dans le visible. Il fallait un télescope infrarouge plus puissant que Hubble pour la recueillir.",
+   "decouverte": "Son miroir de 6,5 mètres voyage replié pour le lancement, puis s’ouvre dans l’espace. Webb observe en infrarouge depuis les environs du point de Lagrange L2.",
+   "impact": "Le 12 juillet 2022, ses premières images en couleur sont publiées, dont un champ profond de l’amas de galaxies SMACS 0723. Il aide depuis à étudier les premières galaxies et des mondes lointains.",
+   "cloture": "Regarder loin, c’est regarder tôt. Webb recueille une lumière qui a voyagé très longtemps pour nous parvenir."
+  },
+  "artemis-2": {
+   "accroche": "Quatre voyageurs partent vers la Lune. Ils ne s’y poseront pas, mais ils iront plus loin qu’aucun humain avant eux.",
+   "contexte": "Depuis plus de cinquante ans, aucun équipage n’avait repris la route de la Lune. En avril 2026, Reid Wiseman, Victor Glover, Christina Koch et Jeremy Hansen embarquent pour la mission Artemis II.",
+   "probleme": "Avant de pouvoir se poser de nouveau, il faut éprouver le vaisseau avec un équipage à bord, loin de la Terre.",
+   "decouverte": "L’équipage contourne la Lune à bord du vaisseau Orion, sans s’y poser, et s’éloigne à plus de 400 000 kilomètres de la Terre.",
+   "impact": "C’est un record de distance pour des êtres humains, et le premier voyage habité vers la Lune depuis plus d’un demi-siècle. Le vol sert de test pour les missions suivantes.",
+   "cloture": "Parfois, aller très loin sert d’abord à préparer le prochain départ."
+  },
+  "balayeurs-orbite": {
+   "accroche": "Souvenir imaginé. Un jour, il a fallu faire le ménage au-dessus de nos têtes.",
+   "contexte": "Dans ce souvenir, l’orbite autour de la Terre est encombrée d’épaves. Elles menacent les satellites qui surveillent les tempêtes.",
+   "probleme": "Sans ces satellites, les tempêtes se voient venir moins tôt.",
+   "decouverte": "Une coalition lance de petits remorqueurs. Ils capturent les épaves et les ramènent brûler dans l’atmosphère.",
+   "impact": "Chaque pays contribue selon l’usage qu’il fait de l’espace.",
+   "cloture": "Ce récit est imaginé. Les débris orbitaux, eux, sont déjà un problème bien réel."
+  },
+  "serre-lunaire": {
+   "accroche": "Souvenir imaginé. Quelques pois chiches oubliés dans une poche, et une base lunaire qui se met à verdir.",
+   "contexte": "Dans ce souvenir, un équipage international vit dans une base sur la Lune, conseillé depuis la Terre par des agriculteurs.",
+   "probleme": "Une panne d’éclairage interrompt les cultures. Loin de tout, chaque repas frais compte.",
+   "decouverte": "Des graines restées dans une poche germent plus vigoureusement que prévu. L’équipage observe, puis ajuste ses cycles de lumière et d’eau.",
+   "impact": "La serre fournit une petite part des repas, et beaucoup de réconfort.",
+   "cloture": "Ce futur est imaginé. Il rappelle que, même très loin, faire pousser quelque chose reste une façon de se sentir chez soi."
+  }
+ }
+}

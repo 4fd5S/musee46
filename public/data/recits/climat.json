@@ -1,0 +1,49 @@
+{
+ "salle": "climat",
+ "_note": "Couche de récit (visiteurs). Les faits proviennent uniquement de oeuvres.json et, pour les œuvres reliées, de achievements.json. oeuvres.json et salles.json restent la source de vérité.",
+ "ouverture": "Rien n’était gagné. Les promesses étaient difficiles à tenir et le temps pressait. Cette salle raconte des femmes et des hommes qui ont refusé d’abandonner : à une table de négociation, aux commandes d’un avion, devant une enzyme au laboratoire.",
+ "introduction": "Entre 2015 et 2018, trois histoires réelles ouvrent des chemins différents : un accord entre les nations, un tour du monde sans carburant, une enzyme qui s’attaque au plastique. Plus loin, deux souvenirs imaginés racontent des récifs replantés et des villes qui retrouvent l’ombre.",
+ "cloture": "Aucune de ces avancées ne suffit seule. Les engagements doivent devenir des actes, et le financement reste le nerf de la transition. Ce que nous transmettons ici, c’est surtout l’obstination.",
+ "oeuvres": {
+  "accord-paris": {
+   "accroche": "Cent quatre-vingt-quinze délégations, une même salle, un même objectif.",
+   "contexte": "Avant Paris, les accords sur le climat, comme le protocole de Kyoto, ne couvraient pas toutes les nations. En décembre 2015, la COP21 réunit les parties à la Convention-cadre des Nations unies sur les changements climatiques.",
+   "probleme": "Le changement climatique d’origine humaine menace les sociétés et les écosystèmes. Il fallait un cadre que chaque pays puisse accepter.",
+   "decouverte": "Le 12 décembre 2015, l’Accord de Paris est adopté. Il vise à contenir le réchauffement bien en dessous de 2 °C et à poursuivre les efforts pour 1,5 °C. Chaque pays fixe ses propres engagements. L’accord entre en vigueur le 4 novembre 2016.",
+   "impact": "Pour la première fois, tous les pays se retrouvent autour d’un objectif commun. En 2023, un premier bilan mondial est conclu à la COP28.",
+   "cloture": "Un accord n’a de valeur que s’il est appliqué, et son application reste un combat. La signature n’était qu’un commencement."
+  },
+  "solar-impulse": {
+   "accroche": "Un avion aux ailes immenses, un seul pilote à bord, et le soleil pour tout carburant.",
+   "contexte": "En mars 2015, Solar Impulse 2 décolle d’Abou Dabi. Bertrand Piccard et André Borschberg vont se relayer, seuls aux commandes, pour faire le tour du monde.",
+   "probleme": "Peut-on faire le tour de la Terre en avion sans une goutte de carburant ?",
+   "decouverte": "Le voyage compte 17 étapes et une longue réparation des batteries à Hawaï. En juillet 2016, l’avion revient à Abou Dabi.",
+   "impact": "L’exploit démontre le potentiel des technologies propres. Il n’annonce pas pour autant des avions de ligne solaires.",
+   "cloture": "Ce vol ne remplaçait rien. Il montrait, étape après étape, ce que des technologies propres pouvaient déjà accomplir."
+  },
+  "enzyme-plastique": {
+   "accroche": "Ils voulaient comprendre une enzyme. Ils l’ont rendue plus efficace, sans l’avoir cherché.",
+   "contexte": "Au Japon, on avait découvert une bactérie capable de dégrader le PET, le plastique de nos bouteilles. Son enzyme porte un nom simple : la PETase.",
+   "probleme": "Le plastique s’accumule. Comprendre comment un être vivant parvient à le décomposer pouvait ouvrir une piste.",
+   "decouverte": "Une équipe de l’Université de Portsmouth et du laboratoire américain NREL modifie l’enzyme pour retracer son évolution. Surprise : la variante obtenue se révèle plus performante que l’originale.",
+   "impact": "Ce résultat, publié en 2018, montre qu’une enzyme naturelle peut être améliorée.",
+   "cloture": "Il ne suffisait pas à résoudre la pollution plastique. Mais il rappelle que la curiosité trouve parfois ce que personne ne cherchait."
+  },
+  "jardins-de-corail": {
+   "accroche": "Souvenir imaginé. Après la chaleur, il restait quelques coraux. Ils ont suffi pour recommencer.",
+   "contexte": "Dans ce souvenir, des villages côtiers sortent de vagues de chaleur terribles.",
+   "probleme": "Sans récifs vivants, les poissons s’en vont, et avec eux une part de la vie des villages.",
+   "decouverte": "Des pêcheurs repèrent les coraux qui ont survécu. Avec des biologistes, ils les bouturent et surveillent leur croissance.",
+   "impact": "En 2038, plusieurs récifs abritent de nouveau des poissons.",
+   "cloture": "Tous n’ont pas pu être sauvés. Ce récit imaginé ne promet pas de miracle, seulement la valeur de ce que l’on choisit de replanter."
+  },
+  "villes-oasis": {
+   "accroche": "Souvenir imaginé. Des rues brûlantes, des capteurs bon marché, et des savoirs anciens qu’on avait presque oubliés.",
+   "contexte": "Dans ce souvenir, des habitants de villes méditerranéennes cartographient eux-mêmes les rues les plus chaudes avec des capteurs bon marché.",
+   "probleme": "Pendant les canicules, certaines rues deviennent invivables.",
+   "decouverte": "La carte guide les travaux : patios, toiles d’ombrage, arbres sobres en eau, matériaux clairs.",
+   "impact": "En 2044, ces quartiers-oasis offrent un refuge pendant les canicules.",
+   "cloture": "Ce futur est imaginé. Il emprunte pourtant beaucoup au passé : l’ombre, la cour intérieure, la couleur claire des murs."
+  }
+ }
+}

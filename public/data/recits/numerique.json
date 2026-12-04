@@ -1,0 +1,49 @@
+{
+ "salle": "numerique",
+ "_note": "Couche de récit (visiteurs). Les faits proviennent uniquement de oeuvres.json et, pour les œuvres reliées, de achievements.json. oeuvres.json et salles.json restent la source de vérité.",
+ "ouverture": "Le meilleur du numérique tient parfois dans la main : une carte nue qu’on branche pour apprendre, un cadenas discret près d’une adresse, un calcul qui révèle la forme d’une protéine. Cette salle garde des outils qui ouvrent, protègent et font comprendre.",
+ "introduction": "De 2012 à 2020, trois réalisations réelles ont rendu le numérique plus accessible, plus sûr et plus utile à la science. Au-delà de 2026, deux souvenirs imaginés confient ces outils aux communautés et aux citoyens.",
+ "cloture": "Une technologie puissante demande des règles et de la vigilance. Comprendre ces outils est devenu une compétence citoyenne, et peut-être la plus précieuse de toutes.",
+ "oeuvres": {
+  "raspberry-pi": {
+   "accroche": "Un ordinateur grand comme une carte, livré sans écran ni clavier, pour qu’on ose le bricoler.",
+   "contexte": "Le 29 février 2012, la Fondation Raspberry Pi, autour d’Eben Upton, met en vente son premier modèle.",
+   "probleme": "Comment donner à chacun, et d’abord aux élèves, une machine pour apprendre l’informatique en mettant les mains dedans ?",
+   "decouverte": "Le premier Raspberry Pi coûte environ 35 dollars. Il est livré nu, sans écran ni clavier, et conçu pour encourager l’apprentissage.",
+   "impact": "Écoles et passionnés s’en emparent pour des milliers de projets.",
+   "cloture": "Ce qui comptait n’était pas la puissance de la machine, mais la permission qu’elle donnait : essayer, se tromper, recommencer."
+  },
+  "lets-encrypt": {
+   "accroche": "Un petit cadenas, à côté de l’adresse d’un site. On ne le remarque plus, et c’est là sa réussite.",
+   "contexte": "Le 14 septembre 2015, Let’s Encrypt délivre son premier certificat reconnu publiquement. Derrière ce service, une autorité à but non lucratif, l’Internet Security Research Group, avec Mozilla, l’EFF et d’autres partenaires.",
+   "probleme": "Chiffrer les échanges d’un site avec HTTPS demande un certificat. Comment le rendre accessible à tous les sites, même les plus modestes ?",
+   "decouverte": "Let’s Encrypt rend ces certificats gratuits et automatise leur obtention.",
+   "impact": "Les sites adoptent plus facilement HTTPS, qui chiffre les échanges entre le visiteur et le serveur.",
+   "cloture": "Un cadenas protège la conversation, pas l’intention de celui qui parle : il ne garantit pas qu’un site est honnête. La confiance reste aussi une affaire de vigilance."
+  },
+  "alphafold": {
+   "accroche": "Une protéine est une longue chaîne qui se replie sur elle-même. Sa forme décide de ce qu’elle fait.",
+   "contexte": "La fonction d’une protéine dépend beaucoup de sa forme en trois dimensions. Prédire cette forme à partir de sa seule séquence était un défi vieux d’environ cinquante ans.",
+   "probleme": "Déterminer une seule structure pouvait demander des années de laboratoire.",
+   "decouverte": "En 2020, le modèle d’intelligence artificielle AlphaFold2, de Google DeepMind, réalise une percée : il prédit la forme de protéines avec une précision remarquable.",
+   "impact": "Ses prédictions aident des chercheurs du monde entier, par exemple pour comprendre la résistance aux antibiotiques. En 2024, Demis Hassabis et John Jumper partagent le prix Nobel de chimie avec David Baker, récompensé pour la conception de protéines.",
+   "cloture": "Une structure prédite n’est pas encore un médicament : elle doit être vérifiée par l’expérience. Mais elle épargne parfois des années d’attente."
+  },
+  "bibliotheque-langues": {
+   "accroche": "Souvenir imaginé. Des voix d’anciens, enregistrées avec leur accord, deviennent des outils pour les plus jeunes.",
+   "contexte": "Dans ce souvenir, des jeunes enregistrent les récits de leurs aînés, avec leur accord. Linguistes et développeurs travaillent à leurs côtés.",
+   "probleme": "Une langue qui disparaît emporte un savoir avec elle. Et celles et ceux qui la parlent veulent rester maîtres de ce qu’on en fait.",
+   "decouverte": "Les communautés gardent le contrôle des données et de leurs usages. En 2031, de petits modèles traduisent ces langues hors connexion, sur des téléphones modestes.",
+   "impact": "Les langues se transmettent aussi par l’écran, sans dépendre d’une connexion.",
+   "cloture": "Ce récit est imaginé. Il pose une règle simple : rien sur une langue sans celles et ceux qui la parlent."
+  },
+  "bouclier-citoyen": {
+   "accroche": "Souvenir imaginé. Un bug pendant un exercice, et soudain l’histoire entière d’une fausse image apparaît à l’écran.",
+   "contexte": "Dans ce souvenir, des étudiants en cybersécurité et des journalistes travaillent ensemble sur des images truquées.",
+   "probleme": "Une image retouchée peut circuler sans que personne ne sache d’où elle vient ni ce qui a été changé.",
+   "decouverte": "Les étudiants transforment l’erreur en un outil libre. Il rend visibles l’origine et les retouches d’un contenu signé.",
+   "impact": "Chacun peut vérifier avant de partager.",
+   "cloture": "Sa qualité la plus rare est imaginée, mais précieuse : l’outil dit aussi quand il ne sait pas."
+  }
+ }
+}

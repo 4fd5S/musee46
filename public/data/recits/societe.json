@@ -1,0 +1,49 @@
+{
+ "salle": "societe",
+ "_note": "Couche de récit (visiteurs). Les faits proviennent uniquement de oeuvres.json et, pour les œuvres reliées, de achievements.json. oeuvres.json et salles.json restent la source de vérité.",
+ "ouverture": "Les plus belles inventions ne sont pas toujours des machines. Ce sont parfois des façons nouvelles de vivre ensemble : une carte tracée par des inconnus, un traité qui ouvre les livres, un dialogue tenu au milieu d’une crise.",
+ "introduction": "De 2010 à 2015, trois histoires réelles montrent la force des gestes collectifs. Au-delà de 2026, deux souvenirs imaginés installent la réparation au cœur des quartiers et une chaise vide dans les assemblées.",
+ "cloture": "Les droits écrits doivent devenir des droits vécus. Ce que cette salle garde en mémoire, ce sont des personnes qui ont choisi de s’asseoir ensemble, et de rester.",
+ "oeuvres": {
+  "cartes-haiti": {
+   "accroche": "Après un séisme, des centaines d’inconnus se mettent à dessiner, chacun derrière son écran.",
+   "contexte": "Le 12 janvier 2010, un séisme frappe Haïti.",
+   "probleme": "Pour porter secours, il faut savoir où passent les routes et où se trouvent les bâtiments.",
+   "decouverte": "Des contributeurs d’OpenStreetMap tracent routes et bâtiments à partir d’images satellites. En quelques semaines, des centaines de volontaires enrichissent fortement la carte.",
+   "impact": "Ces données libres soutiennent les équipes humanitaires. L’Humanitarian OpenStreetMap Team prend ensuite le relais.",
+   "cloture": "Aucun de ces volontaires ne portait de civière. Ils ont pourtant aidé, à distance, trait après trait."
+  },
+  "traite-marrakech": {
+   "accroche": "Un livre n’est vraiment ouvert que si chacun peut le lire.",
+   "contexte": "Le 27 juin 2013, au Maroc, les États membres de l’OMPI adoptent le traité de Marrakech, porté aussi par des associations de personnes aveugles.",
+   "probleme": "Pour les personnes aveugles, malvoyantes ou empêchées de lire les imprimés, créer et partager des livres accessibles se heurtait au droit d’auteur.",
+   "decouverte": "Le traité crée des exceptions au droit d’auteur au profit de ces lecteurs. Il facilite aussi l’échange de formats accessibles d’un pays à l’autre.",
+   "impact": "Il entre en vigueur le 30 septembre 2016.",
+   "cloture": "Le traité ne lit à la place de personne. Il retire un obstacle, et c’est parfois tout ce qu’il faut."
+  },
+  "quartet-tunisien": {
+   "accroche": "Quatre organisations, une table, et des adversaires qui acceptent de se parler.",
+   "contexte": "Après la révolution de 2011, la Tunisie construit sa démocratie. En 2013, le pays traverse une grave crise politique.",
+   "probleme": "Les forces politiques s’opposent. Il faut trouver un lieu où elles acceptent de dialoguer.",
+   "decouverte": "Quatre organisations de la société civile, l’UGTT, l’UTICA, la LTDH et l’Ordre national des avocats, mènent un dialogue national entre ces forces opposées.",
+   "impact": "En 2015, le Quartet reçoit le prix Nobel de la paix, pour sa contribution à la construction d’une démocratie pluraliste.",
+   "cloture": "Le dialogue n’a rien de spectaculaire. Il demande seulement de rester à la table quand tout pousse à la quitter."
+  },
+  "ateliers-reparation": {
+   "accroche": "Souvenir imaginé. Un objet cassé, un voisin retraité, une apprentie, et un après-midi pour le réparer ensemble.",
+   "contexte": "Dans ce souvenir, des ateliers de quartier ouvrent leurs portes. Retraités, apprentis et voisins y partagent leurs outils.",
+   "probleme": "Des objets finissent jetés, faute d’une pièce introuvable.",
+   "decouverte": "Des plans libres permettent de refaire les pièces introuvables, et les plus anciens transmettent l’art de réparer.",
+   "impact": "En 2029, réparer devient une activité sociale autant qu’un geste contre le gaspillage.",
+   "cloture": "Ce futur est imaginé. Il suppose seulement de garder des lieux où l’on apprend les uns des autres."
+  },
+  "assemblees-futur": {
+   "accroche": "Souvenir imaginé. Dans la salle, une chaise reste vide. Elle est réservée à quelqu’un qui n’est pas encore né.",
+   "contexte": "Dans ce souvenir, des habitants tirés au sort se réunissent en assemblées citoyennes.",
+   "probleme": "Les décisions d’aujourd’hui pèsent sur des personnes qui ne peuvent pas encore donner leur avis.",
+   "decouverte": "Les membres écoutent des experts et débattent de leurs désaccords, face à la chaise vide qui rappelle les générations à venir.",
+   "impact": "En 2046, plusieurs villes publient une réponse à chacune de leurs recommandations.",
+   "cloture": "C’est le dernier souvenir de ce musée, et il est imaginé. À vous de décider s’il restera un souvenir, ou s’il deviendra une histoire vraie."
+  }
+ }
+}
